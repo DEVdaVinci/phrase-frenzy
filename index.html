@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <base href="/phrase-frenzy/">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#00716c">
+  <title>Phrase Frenzy</title>
+</head>
+<body style="margin:0;background:#fffbf2">
+  <p id="status" role="status" style="color:#213547;font:18px system-ui;text-align:center">Loading Phrase Frenzy...</p>
+  <script>
+    window.addEventListener('flutter-first-frame', () => document.getElementById('status')?.remove());
+    setTimeout(() => {
+      const status = document.getElementById('status');
+      if (status) status.innerHTML = 'Still loading? Check browser storage permissions and <a href="./">reload</a> or <a href="https://github.com/DEVdaVinci/phrase-frenzy/releases/latest">download the game</a>.';
+    }, 30000);
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
