@@ -87155,10 +87155,10 @@ A.Hu.prototype={
 I(a){var s=null
 return new A.c4(B.ET,A.asD(B.WZ,A.b([A.asr(B.o2,B.Uu,new A.ZM(),s,s),A.asr(B.o2,B.UH,new A.ZN(),s,s)],t.p),0,12),s)}}
 A.ZM.prototype={
-$0(){return self.window.open("https://github.com/DEVdaVinci/phrase-frenzy/releases/download/v1.4.0/Phrase-Frenzy-1.4-Windows-x64.zip","_self")},
+$0(){return self.window.open("https://github.com/DEVdaVinci/phrase-frenzy/releases/download/v1.5.0/Phrase-Frenzy-1.5-Windows-x64.zip","_self")},
 $S:0}
 A.ZN.prototype={
-$0(){return self.window.open("https://github.com/DEVdaVinci/phrase-frenzy/releases/download/v1.4.0/Phrase-Frenzy-1.4-Android.apk","_self")},
+$0(){return self.window.open("https://github.com/DEVdaVinci/phrase-frenzy/releases/download/v1.5.0/Phrase-Frenzy-1.5-Android.apk","_self")},
 $S:0}
 A.JQ.prototype={
 I(a){var s=null,r=A.J(a).p2.c
